@@ -1,0 +1,6 @@
+kit/
+kit.tar.gz
+bundles/
+out/
+__pycache__/
+SESSION*.md
